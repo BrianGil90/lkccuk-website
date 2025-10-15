@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+  "Pretendard Variable", Pretendard, Roboto, "Noto Sans KR", "Segoe UI",
+  "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+  sans-serif; /* Pretendard 문서 권장 스택 기반 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.navbar {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.navbar-brand {
+  letter-spacing: 0.1em;
+}
+
+.navbar-nav .nav-link {
+  color: #333 !important; /* Darker grey for menu items */
+}
+
+.container {
+  max-width: 1140px; /* Adjust for more white space */
+}
+.mass-times-content {
+  max-width: 960px;
+  margin: auto;
+}
+
+.vr {
+  width: 2px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
